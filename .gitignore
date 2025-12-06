@@ -1,0 +1,91 @@
+# Ignore Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Cache
+sysinfo.txt
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Unity Collaborate
+Collab/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.csproj
+*.unityproj
+
+# Visual Studio / VS Code
+.vs/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.VC.db
+*.VC.opendb
+
+# Packages
+# Ignore everything in the Packages folder except manifest and lock files
+[Pp]ackages/!manifest.json
+[Pp]ackages/!packages-lock.json
+
+# Auto-generated
+*.apk
+*.aab
+*.unitypackage
+
+# Asset Store tools
+Assets/AssetStoreTools*
+
+# Generated Lighting
+Assets/**/Lightmap-*
+Assets/**/LightProbes*
+Assets/**/ReflectionProbe-*
+
+# Crash Reports
+*.dmp
+
+# Builds
+*.app
+*.exe
+*.ipa
+
+# TextMesh Pro
+Assets/TextMesh Pro/*/Resources/*.asset
+
+# Addressables
+Assets/AddressableAssetsData/*/*.bin*
+Assets/AddressableAssetsData/*/catalog_*.json
+Assets/AddressableAssetsData/*/settings.json
+
+# Gradle (Android)
+.gradle/
+gradle/
+
+# Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea
+/caches
+/outputs
+/navigation.json
+
+# Xcode (iOS)
+*.pbxproj
+*.xcworkspace
+xcuserdata/
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+DerivedData/
